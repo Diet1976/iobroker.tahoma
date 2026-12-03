@@ -1,7 +1,7 @@
 {
   "common": {
     "name": "tahoma",
-    "version": "0.13.0",
+    "version": "0.13.1-fork.1",
     "news": {
       "0.13.0": {
         "en": "Adapter requires admin >= 7.6.20 now\nRemoved the outdated admin UI files. The settings were already shown with jsonConfig\nLocal API token and gateway PIN are now protected from other adapters (`protectedNative`)\nLocal API token and gateway PIN are now stored encrypted. Existing values are encrypted on the first start\nFixed: The local API token was written to the log\nReplaced the deprecated `request` package with Node.js' own HTTP client",
